@@ -150,6 +150,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .pack-body h3 { font-size: 1.35rem; margin-bottom: 2px; }
 .pack-body p { font-size: 0.95rem; }
 .pack .badge { background: var(--vc-forest); color: var(--vc-avocado); }
+.pack .badge.live { background: var(--vc-avocado); color: var(--vc-forest); }
+.pack-body { display: flex; flex-direction: column; }
+.pack-body > .badge { align-self: flex-start; }
+.pack-body > .pack-inside { margin-bottom: 16px; }
+.btn.pack-store { align-self: flex-start; margin-top: auto; padding: 10px 18px; font-size: 0.92rem; background: var(--vc-forest); border-color: var(--vc-forest); color: var(--vc-avocado); }
+.btn.pack-store:hover { border-color: var(--vc-avocado); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .pack-sub { color: #4F6048; font-weight: 700; font-size: 0.88rem; }
 .pack-inside { color: #4F6048; font-size: 0.88rem; margin: 0; }
 .packs-note { color: var(--vc-muted); font-size: 0.92rem; margin: 16px 0 0; max-width: 75ch; }
