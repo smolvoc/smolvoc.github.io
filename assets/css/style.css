@@ -154,8 +154,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .pack-body { display: flex; flex-direction: column; }
 .pack-body > .badge { align-self: flex-start; }
 .pack-body > .pack-inside { margin-bottom: 16px; }
-.btn.pack-store { align-self: flex-start; margin-top: auto; padding: 10px 18px; font-size: 0.92rem; background: var(--vc-forest); border-color: var(--vc-forest); color: var(--vc-avocado); }
-.btn.pack-store:hover { border-color: var(--vc-avocado); }
+.pack-status { color: #4F6048; font-size: 0.85rem; font-weight: 700; margin: 0 0 12px; }
+.pack-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.btn.pack-btn { padding: 9px 16px; font-size: 0.9rem; background: var(--vc-forest); border-color: var(--vc-forest); color: var(--vc-avocado); }
+.btn.pack-btn.alt { background: transparent; color: var(--vc-forest); border-color: var(--vc-forest); }
+.btn.pack-btn:hover { border-color: #4F6048; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .pack-sub { color: #4F6048; font-weight: 700; font-size: 0.88rem; }
 .pack-inside { color: #4F6048; font-size: 0.88rem; margin: 0; }
