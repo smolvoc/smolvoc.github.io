@@ -156,6 +156,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .pack-body > .pack-inside { margin-bottom: 16px; }
 .pack-status { color: #4F6048; font-size: 0.85rem; font-weight: 700; margin: 0 0 12px; }
 .pack-links { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: auto; }
+.packs:not(.minis) .pack-links { min-height: 5.6rem; }
 .btn.pack-btn { padding: 8px 12px; font-size: 0.84rem; background: var(--vc-forest); border-color: var(--vc-forest); color: var(--vc-avocado); }
 .btn.pack-btn.alt { background: transparent; color: var(--vc-forest); border-color: var(--vc-forest); }
 .btn.pack-btn:hover { border-color: #4F6048; }
